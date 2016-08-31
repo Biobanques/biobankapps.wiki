@@ -1,4 +1,4 @@
-CircleCi [![CircleCI](https://circleci.com/gh/Biobanques/biobankapps.svg?style=svg)](https://circleci.com/gh/Biobanques/biobankapps)
+CircleCi [![CircleCI](https://circleci.com/gh/Biobanques/biobankapps.svg?style=shield)](https://circleci.com/gh/Biobanques/biobankapps)
 
 ***
 
