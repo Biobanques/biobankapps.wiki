@@ -1,4 +1,4 @@
-Welcome to the biobankapps wiki!
+Welcome to the biobankapps wiki!                                <div style="align:right">CircleCi [![CircleCI](https://circleci.com/gh/Biobanques/biobankapps.svg?style=svg)](https://circleci.com/gh/Biobanques/biobankapps)</div>
 
 How to install
 * add the lib php5-mcrypt 
