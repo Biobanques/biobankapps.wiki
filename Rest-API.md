@@ -1,6 +1,10 @@
 We built an API to export software data into a common format ( XML or JSON)
 
-To use it : http://biobankapps.local/softwareapi
+## How to use it
+ get it with a url : http://biobankapps.local/softwareapi    
+ if you want one object, give his ID : http://biobankapps.local/softwareapis/1    
+ if you want a json type, give the special header attribute Accept : application/json    
+ Exemple : curl -i -H "Accept:application/json" "http://biobankapps.local/softwareapi"    
 
 The expected result : 
 ```xml
